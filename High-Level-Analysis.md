@@ -14,19 +14,19 @@ A location stakeholder can sponsor a venue, so that it appears higher on lists, 
 
 # Epics
 
-## Location Import - Administrator
+## Location Import
 We need a way to import additional locations to our database.  This process will be unnecessary if we can rely exclusively on Google Maps data, in which case we may only need a “maintenance” or “managements” epic here.
 
-## User Management - Administrator
+## User Management
 Users can lock themselves out of accounts, can create bad content, or do any number of things that may require admin intervention.  We need an admin-only page where users (and their posted content) can be overridden or deleted.
 
-## Account Creation - Users (, Venue Stakeholders)
+## Account Creation
 Users can create a new account for themselves, or log into an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim stake in venues?)
 
-## “Day” Creation - Users
+## “Day” Creation
 Users can search for supported locations, and string them together into sequences we’re calling “Days”.  These can be tagged, saved, published, and (perhaps) rated
 
-## “Day” Discovery - Users
+## “Day” Discovery
 Users can search for existing “Days”, by tag/filter/survey.  A found Day can be saved for later, rated, or duplicated and modified (so discovery turns into creation).
 
 ## Contribute Stake (Stretch)
