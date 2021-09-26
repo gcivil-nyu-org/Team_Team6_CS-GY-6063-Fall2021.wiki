@@ -39,7 +39,7 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 Users can create a new account for themselves, or log into an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim stake in venues?)
 
 
-##Users - “Day” Creation
+## Users - “Day” Creation
 Users interacting with the application to create “days” will need a set of features to facilitate this. For example, users need to be able to search for supported locations, and string them together into sequential itineraries”. We also need to ensure that these can be saved, tagged, modified etc. Users would benefit from having additional locations suggested to their day creation process based on tags already present for locations in the day they are in the process of generating.
 
 * As a day creator, I want to create an itinerary for a day by combining locations.
@@ -52,7 +52,7 @@ Users interacting with the application to create “days” will need a set of f
 * As a day creator, I want to collaborate with my friends when planning out days.
 * As a day creator, I want to share days with my friends after I have created them.
 
-##Users - “Day” Exploration
+## Users - “Day” Exploration
 Users that primarily use the application for discovery will access a page where they can search for existing “days”, clarify searches by contextual tags on the “days”, and have access to a survey for direct “day” suggestions. “Days” must be flexible in that they can be saved for later once found, rated or tagged with more context, duplicated and modified etc. 
 
 
