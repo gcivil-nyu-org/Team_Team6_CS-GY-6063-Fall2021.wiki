@@ -1,16 +1,17 @@
 # User Personas
 
 ## Administrators 
-This is us boys
+Administrators, for our application, are users with the highest level of access to the overall system and database. These are users importing, maintaining and curating the database of locations that can be accessed to create days from, the days themselves, and finally other users present within the system. Administrators need to have access to user management privileges and internal control privileges. 
 
-## Day Explorers
-People that look for days worth having
+## Explorers and Creators
+At the broadest level, for our application, users are individuals seeking to explore NYC through contextually linked locations that have been collected into “days”. These are people who want to explore new itineraries summarizing day plans aimed at introducing activities and locations that link together based on user recommendation and curation. All users must be able to register accounts on our platform, log into their accounts and manage their information.
 
-## Day Creators
-People that assemble locations into a sequence we call a “day”
+Users can be further subdivided between “day explorers” and “day creators”, or users accessing pre-created “days” to find new spots and experiences in NYC, and users accessing our site to plan out a new day, and then contribute that itinerary back into our database. We expect overlap between these user groups as explorers discover their own preferred spots in NYC and contribute personal “days” back into the application. While explorers and creators may preferentially use some features over others depending on what they value more from the service, these accounts will have the same group of privileges and features provided.
 
-## Location Stakeholders (Stretch)
-A location stakeholder can sponsor a venue, so that it appears higher on lists, or is otherwise suggested.  A location stakeholder can also offer rewards to users that can prove that they visited a location.
+## Venues
+Venues
+We also recognize another class of users in venue stakeholders who may want to review ‘days' that feature their location, and potentially sponsor ‘days’ featuring their business to be preferentially suggested to day explorers. Since our application focuses on contextually linking locations, venue stakeholders may want to collaborate with other stakeholders who feature heavily in shared days. These users will require another class of accounts with distinct privileges and features provided, but will still require baseline registration, and account management privileges. 
+
 
 # Epics
 
