@@ -26,8 +26,14 @@ Administrators will need access to import features to add new locations/venues t
 * As an administrator, I want to remove days as they become obsolete.
 
 
-## User Management
+## Administrator - User Management
 Users can lock themselves out of accounts, can create bad content, or do any number of things that may require admin intervention.  We need an admin-only page where users (and their posted content) can be overridden or deleted.
+
+* As an administrator, I want to add/delete itineraries created by my users.
+* As an administrator, I want to manage contextual tags on itineraries created by my users.
+* As an administrator, I want to manage contextual tags on locations left by my users.
+* As an administrator, I want to be able to restrict or restore user access.
+
 
 ## Account Creation
 Users can create a new account for themselves, or log into an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim stake in venues?)
