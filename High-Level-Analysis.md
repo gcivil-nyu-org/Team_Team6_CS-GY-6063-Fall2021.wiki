@@ -7,7 +7,7 @@ Administrators, for our application, are users with the highest level of access 
 At the broadest level, for our application, users are individuals seeking to explore NYC through contextually linked locations that have been collected into “days”. These are people who want to explore new itineraries summarizing day plans aimed at introducing activities and locations that link together based on user recommendation and curation. All users must be able to register accounts on our platform, log into their accounts and manage their information.
 
 Users can be further subdivided between “day explorers” and “day creators”, or users accessing pre-created “days” to find new spots and experiences in NYC, and users accessing our site to plan out a new day, and then contribute that itinerary back into our database. We expect overlap between these user groups as explorers discover their own preferred spots in NYC and contribute personal “days” back into the application. While explorers and creators may preferentially use some features over others depending on what they value more from the service, these accounts will have the same group of privileges and features provided.
-###Day Explorers
+##Day Explorers
 They are the main group of Application services, and their existence makes the existence of this community meaningful. They are the content consumer. In our vision, they are residents who live in NYU for a long time. They don't like the massive low-quality content on Google Map and instead seek a high-quality life experience. This is why they use our service. At the same time, they look forward to many localized experience-centric “Plans”.
 
 
