@@ -9,14 +9,22 @@ At the broadest level, for our application, users are individuals seeking to exp
 Users can be further subdivided between “day explorers” and “day creators”, or users accessing pre-created “days” to find new spots and experiences in NYC, and users accessing our site to plan out a new day, and then contribute that itinerary back into our database. We expect overlap between these user groups as explorers discover their own preferred spots in NYC and contribute personal “days” back into the application. While explorers and creators may preferentially use some features over others depending on what they value more from the service, these accounts will have the same group of privileges and features provided.
 
 ## Venues
-Venues
 We also recognize another class of users in venue stakeholders who may want to review ‘days' that feature their location, and potentially sponsor ‘days’ featuring their business to be preferentially suggested to day explorers. Since our application focuses on contextually linking locations, venue stakeholders may want to collaborate with other stakeholders who feature heavily in shared days. These users will require another class of accounts with distinct privileges and features provided, but will still require baseline registration, and account management privileges. 
 
 
 # Epics
 
-## Location Import
-We need a way to import additional locations to our database.  This process will be unnecessary if we can rely exclusively on Google Maps data, in which case we may only need a “maintenance” or “managements” epic here.
+## Administrator - Location Import
+Administrator - Location/Days Management
+Administrators will need access to import features to add new locations/venues to the database - this is specifically referring to entries for locations that can be combined by users to generate their “days”. Alternatively, if we can rely exclusively on external APIs, administrators will just need some way to maintain and control this central locations database.
+
+* As an administrator, I want access privileges over location entries.
+* As an administrator, I want access privileges over days entries.
+* As an administrator, I want to modify new locations as they become relevant to the application.
+* As an administrator, I want to remove locations as they become obsolete.
+* As an administrator, I want to modify new days as they become relevant to the application.
+* As an administrator, I want to remove days as they become obsolete.
+
 
 ## User Management
 Users can lock themselves out of accounts, can create bad content, or do any number of things that may require admin intervention.  We need an admin-only page where users (and their posted content) can be overridden or deleted.
