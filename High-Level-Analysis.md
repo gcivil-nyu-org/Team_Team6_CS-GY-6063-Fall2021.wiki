@@ -44,12 +44,14 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 
 ## User Account Creation and Management 
 Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim a stake in venues?)
-* As a User, I want to be able to create a unique Internet Identity with no conflict with other users.
-* As a User, My personal information should be encrypted and cannot be accessed by unauthorized users on the public internet.
-* As a User, I don't have to switch between Creator and viewer roles.
-* As a User, I want to restore my browsing progress so that I can restore my progress after I login again.
-* As a User I want to be able to upload pictures for my profile.
-* As a new user to the app, I want to be able to use my Google/Facebook/Instagram Account to login. So I don’t have to create a new account.
+* As a user, I want to be able to create a unique Internet Identity with no conflict with other users.
+* As a user, My personal information should be encrypted and cannot be accessed by unauthorized users on the public internet.
+* As a user, I don't have to switch between Creator and viewer roles.
+* As a user, I want to restore my browsing progress so that I can restore my progress after I log in again.
+* As a user, I want to be able to upload pictures for my profile.
+* As a new user of the app, I want to be able to use my Google/Facebook/Instagram Account to log in. So I don’t have to create a new account.
+* As a user, I want to have a profile page to see all personal information, created day plans, and saved public day plans.
+
 
 
 
