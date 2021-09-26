@@ -44,6 +44,12 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 
 ## Account Creation
 Users can create a new account for themselves, or log into an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim stake in venues?)
+* As an Administrator, I want the ability to query and update part of the database.
+* As an Administrator, I want the ability to browse all the posts without location restrictions.
+* As an Administrator, I want the privilege to ban users from listing posts.
+* As an Administrator, I want the privilege to unban users.
+* As an Administrator, I want the right to top current venus.
+
 
 
 ## Users - “Day” Creation
