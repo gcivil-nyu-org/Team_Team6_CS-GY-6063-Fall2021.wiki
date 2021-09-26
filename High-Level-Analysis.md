@@ -42,9 +42,9 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 * As an administrator, I want to be able to restrict or restore user access.
 
 
-## Account Creation
-Users can create a new account for themselves, or log into an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim stake in venues?)
-* As a User, I want to be able to create an unique Internet Identity with no conflict with other users.
+## User Account Creation and Management 
+Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim a stake in venues?)
+* As a User, I want to be able to create a unique Internet Identity with no conflict with other users.
 * As a User, My personal information should be encrypted and cannot be accessed by unauthorized users on the public internet.
 * As a User, I don't have to switch between Creator and viewer roles.
 * As a User, I want to restore my browsing progress so that I can restore my progress after I login again.
