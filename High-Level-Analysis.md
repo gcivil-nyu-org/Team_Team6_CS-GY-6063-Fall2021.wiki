@@ -38,11 +38,32 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 ## Account Creation
 Users can create a new account for themselves, or log into an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim stake in venues?)
 
-## “Day” Creation
-Users can search for supported locations, and string them together into sequences we’re calling “Days”.  These can be tagged, saved, published, and (perhaps) rated
 
-## “Day” Discovery
-Users can search for existing “Days”, by tag/filter/survey.  A found Day can be saved for later, rated, or duplicated and modified (so discovery turns into creation).
+##Users - “Day” Creation
+Users interacting with the application to create “days” will need a set of features to facilitate this. For example, users need to be able to search for supported locations, and string them together into sequential itineraries”. We also need to ensure that these can be saved, tagged, modified etc. Users would benefit from having additional locations suggested to their day creation process based on tags already present for locations in the day they are in the process of generating.
+
+* As a day creator, I want to create an itinerary for a day by combining locations.
+* As a day creator, I want to access a list of locations available on the site.
+* As a day creator, I want to visualize the day that I am creating.
+* As a day creator, I want to refine my location searches by context tags.
+* As a day creator, I want locations referred to me based on tags for locations already present in the day I am making.
+* As a day creator, I want to add contextual tags to the overall day I create.
+* As a day creator, I want to add contextual tags to locations as I access them for my days.
+* As a day creator, I want to collaborate with my friends when planning out days.
+* As a day creator, I want to share days with my friends after I have created them.
+
+##Users - “Day” Exploration
+Users that primarily use the application for discovery will access a page where they can search for existing “days”, clarify searches by contextual tags on the “days”, and have access to a survey for direct “day” suggestions. “Days” must be flexible in that they can be saved for later once found, rated or tagged with more context, duplicated and modified etc. 
+
+
+* As a day explorer, I want to access existing “days” created by other users.
+* As a day explorer, I want existing “days” sorted and displayed to me.
+* As a day explorer, I want to refine my search for existing “days”.
+* As a day explorer, I want to add new tags to existing “days” I complete.
+* As a day explorer, I want to record “days” I’ve already done to track my interactions.
+* As a day explorer, I want to copy existing “days” in case I want to create my own versions.
+* As a day explorer, I want a suggestion mechanism when I don’t feel like directly exploring the database of days. 
+
 
 ## Contribute Stake (Stretch)
 A Location Stakeholder can contribute stake to a location.  This includes any of the many possible ways that a person might sponsor a location.  For instance, making a location appear higher in search results, or offering promotions for checking in a location with a QR code.
