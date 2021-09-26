@@ -69,9 +69,9 @@ Users that primarily use the application for discovery will access a page where 
 Users that primarily use the application to keep track of their locations will access a page where they can search for existing “days” that feature their venue and identify other venues that are often featured in common with them. 
 
 
-As a venue manager, I want to access a summary of “days” featuring my location.
-As a venue manager, I want to see other locations that are featured in common with me.
-As a venue manager, I want to contact other venue managers for locations that are featured in common with me.
-As a venue manager, I want to boost my location’s suggestion rate during day creation.
-As a venue manager, I want to boost days that feature my location during day discovery.
+* As a venue manager, I want to access a summary of “days” featuring my location.
+* As a venue manager, I want to see other locations that are featured in common with me.
+* As a venue manager, I want to contact other venue managers for locations that are featured in common with me.
+* As a venue manager, I want to boost my location’s suggestion rate during day creation.
+* As a venue manager, I want to boost days that feature my location during day discovery.
 
