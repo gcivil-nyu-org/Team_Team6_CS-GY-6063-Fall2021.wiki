@@ -3,7 +3,7 @@
 ## Administrators 
 Administrators, for our application, are users with the highest level of access to the overall system and database. These are users importing, maintaining and curating the database of locations that can be accessed to create days from, the days themselves, and finally other users present within the system. Administrators need to have access to user management privileges and internal control privileges. 
 
-## Explorers and Creators
+### Explorers and Creators
 At the broadest level, for our application, users are individuals seeking to explore NYC through contextually linked locations that have been collected into “days”. These are people who want to explore new itineraries summarizing day plans aimed at introducing activities and locations that link together based on user recommendation and curation. All users must be able to register accounts on our platform, log into their accounts and manage their information.
 
 Users can be further subdivided between “day explorers” and “day creators”, or users accessing pre-created “days” to find new spots and experiences in NYC, and users accessing our site to plan out a new day, and then contribute that itinerary back into our database. We expect overlap between these user groups as explorers discover their own preferred spots in NYC and contribute personal “days” back into the application. While explorers and creators may preferentially use some features over others depending on what they value more from the service, these accounts will have the same group of privileges and features provided.
