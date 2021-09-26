@@ -10,6 +10,9 @@ Users can be further subdivided between “day explorers” and “day creators�
 
 ### Day Explorers
 They are the main group of Application services, and their existence makes the existence of this community meaningful. They are the content consumer. In our vision, they are residents who live in NYU for a long time. They don't like the massive low-quality content on Google Map and instead seek a high-quality life experience. This is why they use our service. At the same time, they look forward to many localized experience-centric “Plans”.
+### Day Creators
+Day Creators are providers of high-quality content in the community. They love life and photography and are very happy to share their excellent experiences to help others. While they provide content, they can also get a share of the platform. Our platform generally encourages non-profitable-based experience sharing. But it cannot be ruled out that many people will publish content on our platform for profit.
+
 
 
 ## Venues
