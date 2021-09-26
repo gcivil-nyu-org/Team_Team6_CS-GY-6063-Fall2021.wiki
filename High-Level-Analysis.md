@@ -65,5 +65,13 @@ Users that primarily use the application for discovery will access a page where 
 * As a day explorer, I want a suggestion mechanism when I don’t feel like directly exploring the database of days. 
 
 
-## Contribute Stake (Stretch)
-A Location Stakeholder can contribute stake to a location.  This includes any of the many possible ways that a person might sponsor a location.  For instance, making a location appear higher in search results, or offering promotions for checking in a location with a QR code.
+## Venues - Location/Collaboration Management
+Users that primarily use the application to keep track of their locations will access a page where they can search for existing “days” that feature their venue and identify other venues that are often featured in common with them. 
+
+
+As a venue manager, I want to access a summary of “days” featuring my location.
+As a venue manager, I want to see other locations that are featured in common with me.
+As a venue manager, I want to contact other venue managers for locations that are featured in common with me.
+As a venue manager, I want to boost my location’s suggestion rate during day creation.
+As a venue manager, I want to boost days that feature my location during day discovery.
+
