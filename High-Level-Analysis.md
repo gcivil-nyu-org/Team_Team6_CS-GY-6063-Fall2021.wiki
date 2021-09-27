@@ -1,3 +1,5 @@
+![High Level Analysis Diagram](https://raw.githubusercontent.com/gcivil-nyu-org/Team_Team6_CS-GY-6063-Fall2021/develop/images/high_level_analysis_diagram.png)
+
 # User Personas
 
 ## Administrators 
