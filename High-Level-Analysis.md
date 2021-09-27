@@ -14,7 +14,7 @@ Users can be further subdivided between “Day explorers” and “Day creators�
 Explorers may be the largest subset of our users, and they largely create the community of active users. They are the content consumer. In our vision, they are residents who have lived in NYU for a substantial amount of time. They don't like the massive low-quality content on Google Map and instead seek a high-quality life experience. This is why they use our service. They look forward to many localized experience-centric Days.
 
 ### Creators
-Day Creators are providers of high-quality content in the community. We imagine that they love life and photography and are very happy to share their excellent experiences to for the benefit of others. While they provide content, they can also get a share of the platform. Our platform generally encourages non-profitable-based experience sharing. But it cannot be ruled out that many people will publish content on our platform for profit.
+Day Creators are providers of high-quality content in the community. We imagine that they love life and photography and are very happy to share their excellent experiences to for the benefit of others. We may also consider a rewards system for the benefit of the Creators of widely used or highly rated Days.
 
 
 ## Venues
