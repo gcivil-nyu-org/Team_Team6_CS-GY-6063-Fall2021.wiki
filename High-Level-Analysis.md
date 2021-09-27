@@ -11,10 +11,10 @@ At the broadest level, for our application, users are individuals seeking to exp
 Users can be further subdivided between “Day explorers” and “Day creators”, or users accessing pre-created “Days” to find new spots and experiences in NYC, and users accessing our site to plan out a new Day, and then contribute that itinerary back into our database. We expect overlap between these user groups as explorers discover their own preferred spots in NYC and contribute personal “Days” back into the application. While explorers and creators may preferentially use some features over others depending on what they value more from the service, these accounts will have the same group of privileges and features provided.
 
 ### Day Explorers
-They are the main group of Application services, and their existence makes the existence of this community meaningful. They are the content consumer. In our vision, they are residents who live in NYU for a long time. They don't like the massive low-quality content on Google Map and instead seek a high-quality life experience. This is why they use our service. At the same time, they look forward to many localized experience-centric Days.
+Explorers may be the largest subset of our users, and they largely create the community of active users. They are the content consumer. In our vision, they are residents who have lived in NYU for a substantial amount of time. They don't like the massive low-quality content on Google Map and instead seek a high-quality life experience. This is why they use our service. They look forward to many localized experience-centric Days.
 
 ### Day Creators
-Day Creators are providers of high-quality content in the community. They love life and photography and are very happy to share their excellent experiences to help others. While they provide content, they can also get a share of the platform. Our platform generally encourages non-profitable-based experience sharing. But it cannot be ruled out that many people will publish content on our platform for profit.
+Day Creators are providers of high-quality content in the community. We imagine that they love life and photography and are very happy to share their excellent experiences to for the benefit of others. While they provide content, they can also get a share of the platform. Our platform generally encourages non-profitable-based experience sharing. But it cannot be ruled out that many people will publish content on our platform for profit.
 
 
 ## Venues
