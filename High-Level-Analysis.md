@@ -31,35 +31,33 @@ Administrators will need access to an import interface to add new locations/venu
 * As an administrator, I want access privileges over Days entries.
 * As an administrator, I want to modify new locations as they become relevant to the application.
 * As an administrator, I want to remove locations as they become obsolete.
-* As an administrator, I want to remove Days if they violate our terms of service in some way.
+* As an administrator, I want to remove Days if required by our terms of service.
 
 
 ## Administrator - User Management
 Users can lock themselves out of accounts, can create bad content, or do any number of things that may require admin intervention.  We need an admin-only page where users (and their posted content) can be overridden or deleted.
 
-* As an administrator, I want to add/delete itineraries created by my users.
-* As an administrator, I want to manage contextual tags on itineraries created by my users.
-* As an administrator, I want to manage contextual tags on locations left by my users.
-* As an administrator, I want to be able to restrict or restore user access.
+* As an administrator, I want to add/delete Days created by non-admin users if our terms of service dictate this is required.
+* As an administrator, I want to manage contextual tags on itineraries created by non-admin  users.
+* As an administrator, I want to manage contextual tags on locations left by non-admin  users.
+* As an administrator, I want to be able to restrict or restore user access according to our terms of service.
 
 
 ## User Account Creation and Management 
 Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim a stake in venues?)
 * As a user, I want to be able to create a unique Internet Identity with no conflict with other users.
 * As a user, My personal information should be encrypted and cannot be accessed by unauthorized users on the public internet.
-* As a user, I don't have to switch between Creator and viewer roles.
+* As a user, I don't have to switch between Creator and Explorer roles.
 * As a user, I want to restore my browsing progress so that I can restore my progress after I log in again.
 * As a user, I want to be able to upload pictures for my profile.
 * As a new user of the app, I want to be able to use my Google/Facebook/Instagram Account to log in. So I don’t have to create a new account.
-* As a user, I want to have a profile page to see all personal information, created Day plans, and saved public Day plans.
+* As a user, I want to have a profile page to see all personal information, created Days, and saved public Days.
 * As a user, I want to link my account with an email address/phone number as a secured method or verification method of login.
 
 
 
-
-
 ## Users - “Day” Creation
-Users interacting with the application to create “Days” will need a set of features to facilitate this. For example, users need to be able to search for supported locations, and string them together into sequential itineraries”. We also need to ensure that these can be saved, tagged, modified etc. Users would benefit from having additional locations suggested to their Day creation process based on tags already present for locations in the Day they are in the process of generating.
+Users interacting with the application to create “Days” will need a set of features to facilitate this. For example, users need to be able to search for supported locations, and string them together into sequential itineraries. We also need to ensure that these can be saved, tagged, modified etc. Users would benefit from having additional locations suggested to their Day creation process based on tags already present for locations in the Day they are in the process of generating.
 
 * As a Day creator, I want to create an itinerary for a Day by combining locations.
 * As a Day creator, I want to access a list of locations available on the site.
