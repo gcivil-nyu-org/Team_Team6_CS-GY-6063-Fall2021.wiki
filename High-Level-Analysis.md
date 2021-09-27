@@ -10,10 +10,10 @@ At the broadest level, for our application, users are individuals seeking to exp
 
 Users can be further subdivided between “Day explorers” and “Day creators”, or users accessing pre-created “Days” to find new spots and experiences in NYC, and users accessing our site to plan out a new Day, and then contribute that itinerary back into our database. We expect overlap between these user groups as explorers discover their own preferred spots in NYC and contribute personal “Days” back into the application. While explorers and creators may preferentially use some features over others depending on what they value more from the service, these accounts will have the same group of privileges and features provided.
 
-### Day Explorers
+### Explorers
 Explorers may be the largest subset of our users, and they largely create the community of active users. They are the content consumer. In our vision, they are residents who have lived in NYU for a substantial amount of time. They don't like the massive low-quality content on Google Map and instead seek a high-quality life experience. This is why they use our service. They look forward to many localized experience-centric Days.
 
-### Day Creators
+### Creators
 Day Creators are providers of high-quality content in the community. We imagine that they love life and photography and are very happy to share their excellent experiences to for the benefit of others. While they provide content, they can also get a share of the platform. Our platform generally encourages non-profitable-based experience sharing. But it cannot be ruled out that many people will publish content on our platform for profit.
 
 
@@ -43,7 +43,7 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 * As an administrator, I want to be able to restrict or restore user access according to our terms of service.
 
 
-## User Account Creation and Management 
+## Explorers, Creators, and Venues - Account Creation and Management 
 Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim a stake in venues?)
 * As a user, I want to be able to create a unique Internet Identity with no conflict with other users.
 * As a user, My personal information should be encrypted and cannot be accessed by unauthorized users on the public internet.
@@ -56,7 +56,7 @@ Users can create a new account for themselves, or log in to an existing account.
 
 
 
-## Users - “Day” Creation
+## Creators - “Day” Creation
 Users interacting with the application to create “Days” will need a set of features to facilitate this. For example, users need to be able to search for supported locations, and string them together into sequential itineraries. We also need to ensure that these can be saved, tagged, modified etc. Users would benefit from having additional locations suggested to their Day creation process based on tags already present for locations in the Day they are in the process of generating.
 
 * As a Day creator, I want to create an itinerary for a Day by combining locations.
@@ -69,7 +69,7 @@ Users interacting with the application to create “Days” will need a set of f
 * As a Day creator, I want to collaborate with my friends when planning out Days.
 * As a Day creator, I want to share Days with my friends after I have created them.
 
-## Users - “Day” Exploration
+## Explorers - “Day” Exploration
 Users that primarily use the application for discovery will access a page where they can search for existing “Days”, clarify searches by contextual tags on the “Days”, and have access to a survey for direct “Day” suggestions. “Days” must be flexible in that they can be saved for later once found, rated or tagged with more context, duplicated and modified etc. 
 
 
