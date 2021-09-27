@@ -51,6 +51,7 @@ Users can create a new account for themselves, or log in to an existing account.
 * As a user, I want to be able to upload pictures for my profile.
 * As a new user of the app, I want to be able to use my Google/Facebook/Instagram Account to log in. So I don’t have to create a new account.
 * As a user, I want to have a profile page to see all personal information, created day plans, and saved public day plans.
+* As a user, I want to link my account with an email address/phone number as a secured method or verification method of login.
 
 
 
