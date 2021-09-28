@@ -34,7 +34,7 @@ Administrators will need access to an import interface to add new locations/venu
 * As an administrator, I want to remove Days if required by our terms of service.
 
 
-## Administrator - User Management
+## Administrator - User and Content Management
 Users can lock themselves out of accounts, can create bad content, or do any number of things that may require admin intervention.  We need an admin-only page where users (and their posted content) can be overridden or deleted.
 
 * As an administrator, I want to add/delete Days created by non-admin users if our terms of service dictate this is required.
