@@ -44,7 +44,7 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 
 
 ## Explorers, Creators, and Venues - Account Creation and Management 
-Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.  (perhaps regular users can claim a stake in venues?)
+Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.
 * As a user, I want to be able to create a unique Internet Identity with no conflict with other users.
 * As a user, My personal information should be encrypted and cannot be accessed by unauthorized users on the public internet.
 * As a user, I don't have to switch between Creator and Explorer roles.
