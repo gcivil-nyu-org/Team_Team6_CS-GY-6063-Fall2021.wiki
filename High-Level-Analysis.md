@@ -79,7 +79,7 @@ Users that primarily use the application for discovery will access a page where 
 
 
 ## Venues - Location/Collaboration Management
-Users that primarily use the application to keep track of their locations will access a page where they can search for existing “Days” that feature their venue and identify other venues that are often featured in common with them. 
+Users that primarily use the application to sponsor their locations will access a page where they can search for existing “Days” that feature their venue and identify other venues that are often featured in common with them. 
 
 
 * As a venue manager, I want to access a summary of “Days” featuring my location.
