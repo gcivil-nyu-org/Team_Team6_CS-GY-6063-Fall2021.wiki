@@ -23,7 +23,7 @@ We also recognize another class of users in venue stakeholders who may want to r
 
 # Epics
 
-## DayPlanner Application - Yelp Integration
+## Data Source - Yelp Integration
 The locations data for this application is fetched from Yelp.  The Location model in the database stores the corresponding Yelp ID for the Yelp "business" it is meant to represent.  Day Creators will create Locations in the database (if they don't already exist) each time a Location is added to a Day.  All location data (except the Yelp ID) is fetched from Yelp each time it is needed.  The application can make 5,000 free requests to Yelp per month, and Yelp data can be cached for up to 24 hours.
 
 * The application needs access to valid Yelp API credentials
