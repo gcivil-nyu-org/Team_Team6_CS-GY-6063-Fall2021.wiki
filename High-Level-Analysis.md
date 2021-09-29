@@ -23,15 +23,8 @@ We also recognize another class of users in venue stakeholders who may want to r
 
 # Epics
 
-## Administrator - Location Import
-Administrator - Location/Days Management
-Administrators will need access to an import interface to add new locations/venues to the database - this is specifically referring to entries for locations that can be combined by users to generate their “Days”. Alternatively, if we can rely exclusively on external APIs, administrators will just need some way to maintain and control this central locations database.
-
-* As an administrator, I want access privileges over location entries.
-* As an administrator, I want access privileges over Days entries.
-* As an administrator, I want to modify new locations as they become relevant to the application.
-* As an administrator, I want to remove locations as they become obsolete.
-* As an administrator, I want to remove Days if required by our terms of service.
+## Yelp Integration
+The locations data for this application is fetched from Yelp.  The Location model in the database stores the corresponding Yelp ID for the Yelp "business" it is meant to represent.  Day Creators will create Locations in the database (if they don't already exist) each time a Location is added to a Day.  All location data (except the Yelp ID) is fetched from Yelp each time it is needed.  The application can make 5,000 free requests to Yelp per month, and Yelp data can be cached for up to 24 hours.
 
 
 ## Administrator - User and Content Management
