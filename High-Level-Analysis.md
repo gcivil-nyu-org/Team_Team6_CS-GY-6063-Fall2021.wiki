@@ -26,6 +26,11 @@ We also recognize another class of users in venue stakeholders who may want to r
 ## Yelp Integration
 The locations data for this application is fetched from Yelp.  The Location model in the database stores the corresponding Yelp ID for the Yelp "business" it is meant to represent.  Day Creators will create Locations in the database (if they don't already exist) each time a Location is added to a Day.  All location data (except the Yelp ID) is fetched from Yelp each time it is needed.  The application can make 5,000 free requests to Yelp per month, and Yelp data can be cached for up to 24 hours.
 
+* The system needs access to valid Yelp API credentials
+* The system needs to have a Location model representing a Yelp "business".  Whenever a new Yelp "business" is referred to by the application, a corresponding application Location must be created which stores the Yelp ID.
+* The system needs to fetch Location details from the Yelp API whenever a Location is accessed.
+* The system should cache Location details from Yelp for 24 hours
+
 
 ## Administrator - User and Content Management
 Users can lock themselves out of accounts, can create bad content, or do any number of things that may require admin intervention.  We need an admin-only page where users (and their posted content) can be overridden or deleted.
