@@ -45,8 +45,7 @@ Users can lock themselves out of accounts, can create bad content, or do any num
 Users can create a new account for themselves, or log in to an existing account.  As a stretch goal, Venue Stakeholders can do the same.
 * As a User, I want to be able to create an account so that I can persist data to the application
 * As a user, I expect all personal data to be encrypted to protect my identity
-* As a user, I want to save my browsing progress so that I can restore my progress after I log in again.
-* As a user, I want to have a customizable profile page I can share with the world
+* As a user, I want to be able to save Days and Locations for later use* As a user, I want to have a customizable profile page I can share with the world
 * As a user, I want to be able to use an existing Social Account to log in for my own convenience
 * As a user, I want to have a profile page to see all personal information, created Days, and saved public Days.
 * As a user, I want to be able to reset my password with my email address
