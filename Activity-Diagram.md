@@ -1,1 +1,1 @@
-![](images/Venue_Creation.png)
+![](https://github.com/gcivil-nyu-org/Team_Team6_CS-GY-6063-Fall2021/blob/develop/images/Venue_Creation.png)
