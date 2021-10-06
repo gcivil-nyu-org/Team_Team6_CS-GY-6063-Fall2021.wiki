@@ -11,4 +11,4 @@ This is the High Level Design, where UML diagrams live.
 ![](https://github.com/gcivil-nyu-org/Team_Team6_CS-GY-6063-Fall2021/blob/develop/images/HighLevelDesign/HighLevelDesign_DayExploration1.png)
 
 # Venue-Management
-![](https://github.com/gcivil-nyu-org/Team_Team6_CS-GY-6063-Fall2021/blob/develop/images/HighLevelDesign/Sequence_diagram.png)
+![](https://github.com/gcivil-nyu-org/Team_Team6_CS-GY-6063-Fall2021/blob/develop/images/HighLevelDesign/venue_sequence.png)
